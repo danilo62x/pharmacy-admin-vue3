@@ -1,0 +1,56 @@
+{
+  "common": {
+    "search": "Buscar",
+    "save": "Salvar",
+    "cancel": "Cancelar",
+    "delete": "Excluir",
+    "edit": "Editar",
+    "add": "Adicionar",
+    "close": "Fechar",
+    "confirm": "Confirmar",
+    "loading": "Carregando...",
+    "noResults": "Nenhum resultado encontrado",
+    "actions": "Ações",
+    "all": "Todos",
+    "yes": "Sim",
+    "no": "Não",
+    "back": "Voltar",
+    "next": "Próximo",
+    "previous": "Anterior",
+    "submit": "Enviar"
+  },
+  "nav": {
+    "menu": "Menu",
+    "farmacia": "Farmácia",
+    "account": "Conta",
+    "dashboard": "Dashboard",
+    "medicamentos": "Medicamentos",
+    "receitas": "Receitas",
+    "vendas": "Vendas",
+    "clientes": "Clientes",
+    "fornecedores": "Fornecedores",
+    "profile": "Perfil",
+    "settings": "Configurações"
+  },
+  "header": {
+    "toggleTheme": "Alternar tema",
+    "notifications": "Notificações",
+    "profile": "Perfil",
+    "logout": "Sair",
+    "language": "Idioma"
+  },
+  "auth": {
+    "login": "Entrar",
+    "register": "Criar conta",
+    "forgotPassword": "Esqueci a senha",
+    "resetPassword": "Redefinir senha",
+    "email": "E-mail",
+    "password": "Senha",
+    "confirmPassword": "Confirmar senha",
+    "name": "Nome completo",
+    "rememberMe": "Lembrar de mim",
+    "alreadyHaveAccount": "Já tem uma conta?",
+    "dontHaveAccount": "Ainda não tem conta?",
+    "sendResetLink": "Enviar link de redefinição"
+  }
+}
